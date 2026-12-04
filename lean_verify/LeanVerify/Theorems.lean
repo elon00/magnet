@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms magnet_reentrancy_blocked
+#print axioms magnet_underpaid_rejected
+#print axioms magnet_zero_owner_rejected
+#print axioms magnet_mint_preserves_cap
+#print axioms magnet_mint_conserves_supply_diff
+end LeanVerify
